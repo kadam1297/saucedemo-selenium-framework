@@ -4,6 +4,8 @@
         <classes>
             <class name="com.prashant.tests.LoginTest"/>
             <class name="com.prashant.tests.WindowAlertTest"/>
+            <class name="com.prashant.tests.DropdownTableTest"/>
+
         </classes>
     </test>
 </suite>
